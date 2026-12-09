@@ -1,10 +1,9 @@
 # AuraWall
 
-A desktop live-wallpaper and audio-reactive overlay for Windows built with a 4-canvas rendering architecture (`#bgCanvas`, `#vizCanvas`, `#lyricsCanvas`, `#lightningCanvas`), system-tray controls, and **Spotify Web API** playback integration—allowing users to skip MusicBee setup and local music folders out of the box while still supporting local/fallback modes.
+Take your music experience to next level with added live lyrics , backgrounds , lightnings and audio visualizers . system-tray controls, and **Spotify Web API** playback integration—allowing users to skip MusicBee setup and local music folders out of the box while still supporting local/fallback modes.
 
 ## Features
 
-* **4-Canvas Rendering Pipeline:**
   * **Background (`web/js/background.js`):** Nebula & Stars, Grid Horizon, Bokeh Orbs, Minimal Dark, Retro Horizon, Rain, and Star Web, plus custom image support (`js/bg.jpg`) with drift, bass pulse, dark overlay, cursor parallax, and pointer/click ripples.
   * **Visualizer (`web/js/visualizer.js`):** Radial, Plasma, Bars, Wave, Rings, Mirror, Spiral, Horizon, Dots, Vinyl, Tunnel, DNA, Word Ring, and Word Wave.
   * **Lyrics (`web/js/lyrics.js`):** Constellation, Kinetic, Minimalist, Typewriter, Karaoke, Drift, Spotlight, Split, Pulse Wave, Outline, Blur Focus, Teleprompter, Glitch, and Orbit Text.
