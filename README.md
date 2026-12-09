@@ -11,6 +11,19 @@ Take your music experience to next level with added live lyrics , backgrounds , 
 * **System Tray Controls (`app/tray.py`):** Switch visualizer, background, lyric, and lightning styles live, pick accent colors, toggle Edge Lightning, Pause on Fullscreen, and Demo Preview Mode, or launch `https://open.spotify.com`.
 * **Spotify Integration (`app/spotify_client.py`):** OAuth 2.0 loopback authentication (`http://127.0.0.1:8765/callback`), automatic token refresh, interpolated playback progress, and beat-paced motion without needing a local audio library.
 
+## Quick Start & Running Commands
+
+### 1. Install Dependencies
+Open Command Prompt or PowerShell in the `aura-wall` project folder and install the required Python packages:
+
+pip install -r requirements.txt
+
+### 2. Start
+
+cd /d "E:\Github Projects\aura-wall"
+venv\Scripts\activate
+python -m app.main
+
 ## Spotify Setup (Skip MusicBee & Local Songs Folder)
 
 1. Open the **Spotify Developer Dashboard** and create a new app with **Web API** enabled.
