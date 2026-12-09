@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  overflow: hidden;
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  background: #07080b;
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  color: #ffffff;
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+#bgCanvas { z-index: 1; }
+#vizCanvas { z-index: 2; }
+#lyricsCanvas { z-index: 3; }
+#lightningCanvas { z-index: 4; }
+
+#hud {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+#trackMeta {
+  position: absolute;
+  bottom: 26px;
+  right: 34px;
+  text-align: right;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.9);
+  opacity: 0.85;
+}
+
+#trackTitle {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+#trackArtist {
+  display: block;
+  font-size: 12px;
+  opacity: 0.72;
+  margin-top: 2px;
+}

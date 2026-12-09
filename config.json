@@ -1,0 +1,24 @@
+{
+  "music_folder": "E:\\Songs",
+  "now_playing_file": "E:\\MusicBee\\AppData\\Tags.txt",
+  "fps": 60,
+  "lyric_style": "blur_focus",
+  "visualizer_style": "radial",
+  "edge_lightning": true,
+  "accent_color": "#ffffff",
+  "pause_on_fullscreen": true,
+  "attach_to_desktop": true,
+  "demo_mode": false,
+  "media_source": "auto",
+  "spotify": {
+    "client_id": "8223c718f98a4f4eae6cd4acfee14f12",
+    "client_secret": "db3702ab8bdf41cbb0353c3c3fa37ad5",
+    "redirect_uri": "http://127.0.0.1:8765/callback",
+    "token_file": "data/spotify_tokens.json"
+  },
+  "background_style": "default",
+  "background_image": "js/bg.jpg",
+  "background_dim": 0.62,
+  "visualizer_word": "AURA",
+  "lightning_style": "neon"
+}

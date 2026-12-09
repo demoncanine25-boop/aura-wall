@@ -1,0 +1,30 @@
+---
+
+### 2. `.gitignore`
+
+```gitignore
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Spotify OAuth tokens & local runtime state
+data/spotify_tokens.json
+*.log
+
+# Build & packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
