@@ -20,9 +20,9 @@ pip install -r requirements.txt
 
 ### 2. Start
 
-cd /d "E:\Github Projects\aura-wall"
-venv\Scripts\activate
-python -m app.main
+`cd aura-wall`
+`venv\Scripts\activate`
+`python -m app.main`
 
 ## Spotify Setup (Skip MusicBee & Local Songs Folder)
 
