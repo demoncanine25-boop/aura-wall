@@ -1,3 +1,9 @@
+
+
+
+
+
+
 # AuraWall
 
 Take your music experience to next level with added live lyrics , backgrounds , lightnings and audio visualizers . system-tray controls, and **Spotify Web API** playback integration—allowing users to skip MusicBee setup and local music folders out of the box while still supporting local/fallback modes.
@@ -10,6 +16,8 @@ Take your music experience to next level with added live lyrics , backgrounds , 
   <img src="assets/3.PNG" width="210" alt="AuraWall Preview 3" />
   <img src="assets/4.PNG" width="210" alt="AuraWall Preview 4" />
 </p>
+
+https://github.com/user-attachments/assets/f6e93dbe-1e19-4b55-ba51-1db71974c0fb
 
 ## Features
 
