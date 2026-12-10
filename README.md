@@ -4,10 +4,12 @@ Take your music experience to next level with added live lyrics , backgrounds , 
 
 ## Preview & Setup Screenshots
 
-![AuraWall Preview 1](assets/1.PNG)
-![AuraWall Preview 2](assets/2.PNG)
-![AuraWall Preview 3](assets/3.PNG)
-![AuraWall Preview 4](assets/4.PNG)
+<p align="center">
+  <img src="assets/1.PNG" width="210" alt="AuraWall Preview 1" />
+  <img src="assets/2.PNG" width="210" alt="AuraWall Preview 2" />
+  <img src="assets/3.PNG" width="210" alt="AuraWall Preview 3" />
+  <img src="assets/4.PNG" width="210" alt="AuraWall Preview 4" />
+</p>
 
 ## Features
 
