@@ -16,7 +16,7 @@ Take your music experience to next level with added live lyrics , backgrounds , 
 ### 1. Install Dependencies
 Open Command Prompt or PowerShell in the `aura-wall` project folder and install the required Python packages:
 
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
 ### 2. Start
 
