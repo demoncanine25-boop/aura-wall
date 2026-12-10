@@ -2,6 +2,13 @@
 
 Take your music experience to next level with added live lyrics , backgrounds , lightnings and audio visualizers . system-tray controls, and **Spotify Web API** playback integration—allowing users to skip MusicBee setup and local music folders out of the box while still supporting local/fallback modes.
 
+## Preview & Setup Screenshots
+
+![AuraWall Preview 1](assets/1.PNG)
+![AuraWall Preview 2](assets/2.PNG)
+![AuraWall Preview 3](assets/3.PNG)
+![AuraWall Preview 4](assets/4.PNG)
+
 ## Features
 
   * **Background (`web/js/background.js`):** Nebula & Stars, Grid Horizon, Bokeh Orbs, Minimal Dark, Retro Horizon, Rain, and Star Web, plus custom image support (`js/bg.jpg`) with drift, bass pulse, dark overlay, cursor parallax, and pointer/click ripples.
